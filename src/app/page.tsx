@@ -1,9 +1,11 @@
 import {
   ArrowUpRight,
   BadgeCheck,
+  BrainCircuit,
   Briefcase,
   BriefcaseBusiness,
-  Cloud,
+  Code2,
+  Cpu,
   Database,
   GitBranch,
   Globe2,
@@ -13,7 +15,6 @@ import {
   Server,
   ShieldCheck,
   Terminal,
-  Wrench,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -21,80 +22,97 @@ type IconItem = [LucideIcon, string, string];
 
 const focusAreas = [
   {
-    title: "Endpoint and MDM",
-    icon: Wrench,
-    items: ["Intune", "Device lifecycle", "Asset control", "Compliance checks"],
+    title: "AI and automation",
+    icon: BrainCircuit,
+    items: ["AI agents", "Python scripting", "Workflow automation", "Virtual lab work"],
   },
   {
-    title: "Infrastructure operations",
-    icon: Server,
-    items: ["Windows/Linux", "Servers", "Virtualization", "Production support"],
-  },
-  {
-    title: "Security practice",
+    title: "Web cybersecurity",
     icon: ShieldCheck,
     items: ["OWASP", "Threat modeling", "Secure architecture", "Web app security"],
   },
   {
-    title: "Business technology",
+    title: "Systems and networks",
+    icon: Network,
+    items: ["Systems administration", "Network implementation", "Windows/Linux", "Cisco devices"],
+  },
+  {
+    title: "Modern software",
+    icon: Code2,
+    items: ["Web architectures", "APIs", "Java", "Python", "C"],
+  },
+  {
+    title: "IoT development",
+    icon: Cpu,
+    items: ["Microcontrollers", "Embedded logic", "Hardware/software integration", "Prototyping"],
+  },
+  {
+    title: "Project leadership",
     icon: BriefcaseBusiness,
-    items: ["Procurement", "Logistics", "SLAs", "Stakeholder communication"],
+    items: ["Project management", "Prioritization", "Documentation", "Team coordination"],
   },
 ];
 
 const experience = [
   {
-    company: "EPODIUM INC",
-    role: "Systems Engineer",
-    period: "Current",
+    title: "Systems engineering practice",
+    role: "Software Engineer with hands-on IT operations experience",
+    label: "Systems",
     detail:
-      "MDM operations, IT procurement, international logistics, inventory control and security compliance across a global technology environment.",
+      "Administration of systems, endpoints, security compliance, inventories and technology workflows in real operational environments.",
   },
   {
-    company: "IND Consulting",
-    role: "IT Technician",
-    period: "1 year",
+    title: "Production support and troubleshooting",
+    role: "Application, infrastructure and database diagnostics",
+    label: "Support",
     detail:
-      "Production support for U.S. pharmaceutical clients, troubleshooting infrastructure and Java application issues with logs, SQL and Unix/Linux diagnostics.",
+      "Root-cause analysis using SQL, logs, Unix/Linux environments and structured incident handling for production issues.",
   },
   {
-    company: "Instituto Tecnologico de Sonora",
-    role: "Software Engineer",
-    period: "Education",
+    title: "Software and security foundation",
+    role: "Enterprise architecture, web security and IoT development",
+    label: "Engineering",
     detail:
-      "Software engineering background with enterprise architecture, analytical problem solving, Java, C, Python and microcontrollers.",
+      "Software engineering background with modern web architecture, OWASP-based security research, microcontrollers and analytical problem solving.",
   },
 ];
 
 const projectSlots = [
   {
-    title: "Web security thesis",
+    title: "AI agent workflows",
+    icon: BrainCircuit,
+    description: "Automation and agent-based workflows for practical technology tasks.",
+  },
+  {
+    title: "Web security research",
     icon: ShieldCheck,
-    description: "OWASP-based research focused on secure web application practices.",
+    description: "OWASP-based work around secure application design and threat modeling.",
   },
   {
-    title: "Operations automation",
-    icon: Terminal,
-    description: "Scripting and workflows for IT diagnostics, reporting and repetitive tasks.",
-  },
-  {
-    title: "AI and virtual lab work",
-    icon: Cloud,
-    description: "Experiments with AI agents, virtual machines and applied cybersecurity labs.",
+    title: "IoT and systems labs",
+    icon: Cpu,
+    description: "Microcontroller, virtual machine, network and cybersecurity lab projects.",
   },
 ];
 
 const metrics = [
-  ["Systems", "Engineering"],
-  ["MDM", "Operations"],
-  ["Security", "Compliance"],
-  ["EN/ES", "Communication"],
+  ["Software", "Engineer"],
+  ["AI", "Agents"],
+  ["Web", "Security"],
+  ["IoT", "Microcontrollers"],
+];
+
+const profileLines = [
+  ["Cyber", "web security + OWASP + threat modeling"],
+  ["Networks", "network implementation + Cisco devices"],
+  ["Systems", "Windows/Linux administration + virtualization"],
+  ["Modern web", "architectures + APIs + secure software"],
 ];
 
 const highlights: IconItem[] = [
-  [Network, "Network and Cisco devices", "Configuration, implementation and practical network troubleshooting."],
-  [Database, "SQL and log analysis", "Root-cause work across application and infrastructure incidents."],
-  [Globe2, "Global operations", "Procurement, logistics and coordination across different regions."],
+  [BrainCircuit, "AI-first mindset", "Learning and building with AI agents, automation and applied workflows."],
+  [Server, "Systems administration", "Comfortable around operating systems, servers, virtualization and support work."],
+  [Database, "SQL and diagnostics", "Able to investigate incidents through logs, data and structured root-cause analysis."],
   [GraduationCap, "Certifications", "Oracle OCI, project management and conversational English."],
 ];
 
@@ -141,17 +159,17 @@ export default function Home() {
           <div className="flex flex-col justify-center md:min-h-[500px]">
             <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-md border border-[#d6c7a7] bg-white/80 px-3 py-2 text-sm font-semibold text-[#725514] shadow-sm">
               <BadgeCheck className="size-4" />
-              Systems Engineer | IT Operations | Security
+              Software Engineer | Systems | AI | Security
             </p>
 
             <h1 className="max-w-4xl text-4xl font-semibold leading-[1.05] text-neutral-950 sm:text-6xl lg:text-7xl">
-              Technology operator focused on systems, endpoints and security.
+              Software engineer building practical systems, AI workflows and secure technology.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-neutral-700 sm:text-lg">
-              I manage devices, infrastructure, procurement workflows and production issues
-              with a security-first mindset. I work fast, learn fast and take ownership until
-              things are delivered.
+              I combine software engineering with real practice in systems administration,
+              web cybersecurity, networks, IoT and AI agents. I like solving technical
+              problems with ownership and clear execution.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -177,7 +195,7 @@ export default function Home() {
               <div className="mb-4 flex items-center justify-between border-b border-neutral-800 pb-3">
                 <div className="flex items-center gap-2">
                   <Terminal className="size-4 text-[#68d391]" />
-                  <span className="font-mono text-sm text-neutral-300">systems.profile</span>
+                  <span className="font-mono text-sm text-neutral-300">software.profile</span>
                 </div>
                 <span className="rounded-sm bg-[#68d391] px-2 py-1 font-mono text-xs font-bold text-neutral-950">
                   ACTIVE
@@ -194,15 +212,10 @@ export default function Home() {
               </div>
 
               <div className="mt-4 grid gap-3">
-                {[
-                  ["Current", "Systems Engineer at EPODIUM"],
-                  ["Ops", "MDM + procurement + logistics"],
-                  ["Support", "production incidents + SQL + logs"],
-                  ["Security", "OWASP + compliance + threat modeling"],
-                ].map(([key, value]) => (
+                {profileLines.map(([key, value]) => (
                   <div
                     key={key}
-                    className="grid grid-cols-[92px_1fr] items-center border border-neutral-800 bg-neutral-900 px-4 py-3 font-mono text-sm"
+                    className="grid grid-cols-[104px_1fr] items-center border border-neutral-800 bg-neutral-900 px-4 py-3 font-mono text-sm"
                   >
                     <span className="text-[#68d391]">{key}</span>
                     <span className="text-neutral-300">{value}</span>
@@ -220,25 +233,25 @@ export default function Home() {
             <div>
               <p className="section-label">Experience</p>
               <h2 className="mt-3 max-w-2xl text-3xl font-semibold text-neutral-950 sm:text-4xl">
-                Practical work across IT operations, support and security.
+                Engineering background with practical systems experience.
               </h2>
             </div>
             <p className="max-w-xl text-base leading-7 text-neutral-600">
-              Real environments, real users, real delivery pressure. That is where I do
-              my best work.
+              Software, systems, support, security and project execution. Direct,
+              technical and delivery-focused.
             </p>
           </div>
 
           <div className="grid gap-4 lg:grid-cols-3">
             {experience.map((item) => (
-              <article key={item.company} className="border border-neutral-200 bg-[#fbfaf7] p-6">
+              <article key={item.title} className="border border-neutral-200 bg-[#fbfaf7] p-6">
                 <div className="mb-5 flex items-center justify-between gap-4">
                   <BriefcaseBusiness className="size-6 text-[#0f766e]" />
                   <span className="rounded-md bg-white px-3 py-1 text-sm font-semibold text-neutral-700 ring-1 ring-neutral-200">
-                    {item.period}
+                    {item.label}
                   </span>
                 </div>
-                <h3 className="text-xl font-semibold text-neutral-950">{item.company}</h3>
+                <h3 className="text-xl font-semibold text-neutral-950">{item.title}</h3>
                 <p className="mt-1 text-sm font-semibold text-[#8a5a10]">{item.role}</p>
                 <p className="mt-4 text-base leading-7 text-neutral-600">{item.detail}</p>
               </article>
@@ -250,9 +263,9 @@ export default function Home() {
       <section id="skills" className="border-b border-neutral-200 bg-[#f3f7f6] px-5 py-16 sm:px-8">
         <div className="mx-auto max-w-7xl">
           <p className="section-label">Skills</p>
-          <div className="mt-3 grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
+          <div className="mt-3 grid gap-8 lg:grid-cols-[0.75fr_1.25fr]">
             <h2 className="text-3xl font-semibold text-neutral-950 sm:text-4xl">
-              Focused on technology that keeps businesses running.
+              High-value technical range with project ownership.
             </h2>
             <div className="grid gap-4 sm:grid-cols-2">
               {focusAreas.map((group) => {
@@ -304,12 +317,12 @@ export default function Home() {
             <div>
               <p className="section-label section-label-dark">Projects</p>
               <h2 className="mt-3 max-w-2xl text-3xl font-semibold sm:text-4xl">
-                Project case studies coming next.
+                Technical projects coming next.
               </h2>
             </div>
             <p className="max-w-xl text-base leading-7 text-neutral-300">
-              I will add the real projects here with short writeups, screenshots and the
-              technical decisions behind them.
+              This section is ready for real case studies: AI, cybersecurity, IoT,
+              systems, networking and modern web work.
             </p>
           </div>
 
@@ -334,11 +347,11 @@ export default function Home() {
           <div>
             <p className="section-label">Contact</p>
             <h2 className="mt-3 max-w-3xl text-3xl font-semibold text-neutral-950 sm:text-4xl">
-              Systems, security and operations work with ownership.
+              Software engineering, systems practice and AI-driven execution.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-7 text-neutral-700">
-              Based in Mexico. Comfortable in English and Spanish. Interested in roles
-              where technology, infrastructure and cybersecurity meet.
+              Based in Mexico. Comfortable in English and Spanish. Interested in
+              technology roles where software, systems, security and AI meet.
             </p>
           </div>
 

@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fabricio Aldaco Aguilera | Systems Engineer and IT Operations",
+  title: "Fabricio Aldaco Aguilera | Software Engineer",
   description:
-    "Portfolio for Fabricio Aldaco Aguilera, a systems engineer focused on IT operations, endpoint management, infrastructure, procurement technology and security compliance.",
+    "Portfolio for Fabricio Aldaco Aguilera, a software engineer focused on AI agents, web cybersecurity, systems administration, network implementation, modern web architecture and IoT development.",
 };
 
 export default function RootLayout({
