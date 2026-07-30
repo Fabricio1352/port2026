@@ -96,14 +96,14 @@ const projectSlots = [
 ];
 
 const metrics = [
-  ["Software", "Engineer"],
+  ["SecOps", "Mindset"],
   ["AI", "Agents"],
-  ["Web", "Security"],
-  ["IoT", "Microcontrollers"],
+  ["SysAdmin", "Practice"],
+  ["IoT", "Builder"],
 ];
 
 const profileLines = [
-  ["Cyber", "web security + OWASP + threat modeling"],
+  ["Sys Admin", "systems administration + hardening + automation"],
   ["Networks", "network implementation + Cisco devices"],
   ["Systems", "Windows/Linux administration + virtualization"],
   ["Modern web", "architectures + APIs + secure software"],
@@ -163,7 +163,7 @@ export default function Home() {
             </p>
 
             <h1 className="max-w-4xl text-4xl font-semibold leading-[1.05] text-neutral-950 sm:text-6xl lg:text-7xl">
-              Software engineer building practical systems, AI workflows and secure technology.
+              Software engineer working across IT systems, SecOps, AI automation and practical software.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-neutral-700 sm:text-lg">
