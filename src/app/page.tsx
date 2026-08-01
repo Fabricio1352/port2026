@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   ArrowUpRight,
   BadgeCheck,
@@ -140,14 +141,21 @@ export default function Home() {
             </span>
           </a>
           <div className="hidden items-center gap-2 md:flex">
-            {["Experience", "Skills", "Work", "Contact"].map((item) => (
-              <a
+            {[
+              ["Experience", "#experience"],
+              ["Skills", "#skills"],
+              ["AI", "/ai"],
+              ["Cybersecurity", "/cybersecurity"],
+              ["IT", "/it"],
+              ["Contact", "#contact"],
+            ].map(([item, href]) => (
+              <Link
                 key={item}
                 className="rounded-md px-3 py-2 text-sm font-medium text-neutral-700 transition hover:bg-white hover:text-neutral-950"
-                href={`#${item.toLowerCase()}`}
+                href={href}
               >
                 {item}
-              </a>
+              </Link>
             ))}
           </div>
         </nav>
