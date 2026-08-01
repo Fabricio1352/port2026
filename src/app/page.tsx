@@ -26,31 +26,43 @@ const focusAreas = [
     title: "AI and automation",
     icon: BrainCircuit,
     items: ["AI agents", "Python scripting", "Workflow automation", "Virtual lab work"],
+    expanded:
+      "Hands-on exploration of agent workflows, prompt systems, local tooling and practical automations that reduce repetitive work. This area can later include deeper case studies, demos and measurable outcomes.",
   },
   {
     title: "Web cybersecurity",
     icon: ShieldCheck,
     items: ["OWASP", "Threat modeling", "Secure architecture", "Web app security"],
+    expanded:
+      "Security direction focused on OWASP thinking, defensive design, application risk, authentication, data flows and clear documentation. This can become the strongest section for security-oriented roles.",
   },
   {
     title: "Systems and networks",
     icon: Network,
     items: ["Systems administration", "Network implementation", "Windows/Linux", "Cisco devices"],
+    expanded:
+      "Operational work around endpoints, servers, network fundamentals, troubleshooting and secure connectivity. This section should later include concrete examples from real systems and support work.",
   },
   {
     title: "Modern software",
     icon: Code2,
     items: ["Web architectures", "APIs", "Java", "Python", "C"],
+    expanded:
+      "Software engineering foundation across programming, architecture, APIs and analytical problem solving. The next pass can add real repositories, screenshots and concise technical breakdowns.",
   },
   {
     title: "IoT development",
     icon: Cpu,
     items: ["Microcontrollers", "Embedded logic", "Hardware/software integration", "Prototyping"],
+    expanded:
+      "Builder-oriented experience connecting hardware and software: microcontrollers, embedded logic, serial communication and lab-style prototypes that prove technical curiosity.",
   },
   {
     title: "Project leadership",
     icon: BriefcaseBusiness,
     items: ["Project management", "Prioritization", "Documentation", "Team coordination"],
+    expanded:
+      "Execution layer: organizing work, documenting decisions, coordinating with people and keeping technical projects moving. This should later reference concrete delivery examples.",
   },
 ];
 
@@ -58,9 +70,11 @@ const experience = [
   {
     title: "Systems engineering practice",
     role: "Software Engineer with hands-on IT operations experience",
-    label: "Systems",
+    label: "Current",
     detail:
       "Administration of systems, endpoints, security compliance, inventories and technology workflows in real operational environments.",
+    expanded:
+      "Current direction: combining software engineering with practical systems work. This includes endpoint workflows, operational troubleshooting, documentation, automation, inventory/control processes and the kind of technical ownership needed when real environments are messy.",
   },
   {
     title: "Production support and troubleshooting",
@@ -68,6 +82,8 @@ const experience = [
     label: "Support",
     detail:
       "Root-cause analysis using SQL, logs, Unix/Linux environments and structured incident handling for production issues.",
+    expanded:
+      "Experience-oriented lane for investigating issues from symptoms to root cause. Later we can add specifics around logs, SQL queries, escalation, SLA context, incident notes and examples of problems solved.",
   },
   {
     title: "Software and security foundation",
@@ -75,6 +91,8 @@ const experience = [
     label: "Engineering",
     detail:
       "Software engineering background with modern web architecture, OWASP-based security research, microcontrollers and analytical problem solving.",
+    expanded:
+      "Academic and technical base: architecture, secure web concepts, programming, IoT labs and structured analysis. This card can later become a compact story about the bridge between software, security and systems.",
   },
 ];
 
@@ -144,6 +162,7 @@ export default function Home() {
             {[
               ["Experience", "#experience"],
               ["Skills", "#skills"],
+              ["Projects", "/projects"],
               ["AI", "/ai"],
               ["Cybersecurity", "/cybersecurity"],
               ["IT", "/it"],
@@ -252,17 +271,25 @@ export default function Home() {
 
           <div className="grid gap-4 lg:grid-cols-3">
             {experience.map((item) => (
-              <article key={item.title} className="border border-neutral-200 bg-[#fbfaf7] p-6">
-                <div className="mb-5 flex items-center justify-between gap-4">
-                  <BriefcaseBusiness className="size-6 text-[#0f766e]" />
-                  <span className="rounded-md bg-white px-3 py-1 text-sm font-semibold text-neutral-700 ring-1 ring-neutral-200">
-                    {item.label}
+              <details key={item.title} className="expand-card border border-neutral-200 bg-[#fbfaf7] p-6">
+                <summary className="cursor-pointer list-none focus:outline-none">
+                  <div className="mb-5 flex items-center justify-between gap-4">
+                    <BriefcaseBusiness className="size-6 text-[#0f766e]" />
+                    <span className="rounded-md bg-white px-3 py-1 text-sm font-semibold text-neutral-700 ring-1 ring-neutral-200">
+                      {item.label}
+                    </span>
+                  </div>
+                  <h3 className="text-xl font-semibold text-neutral-950">{item.title}</h3>
+                  <p className="mt-1 text-sm font-semibold text-[#8a5a10]">{item.role}</p>
+                  <p className="mt-4 text-base leading-7 text-neutral-600">{item.detail}</p>
+                  <span className="mt-5 inline-flex text-sm font-semibold text-[#0f766e]">
+                    Click to expand details
                   </span>
+                </summary>
+                <div className="mt-6 border-t border-neutral-200 pt-5">
+                  <p className="text-base leading-8 text-neutral-700">{item.expanded}</p>
                 </div>
-                <h3 className="text-xl font-semibold text-neutral-950">{item.title}</h3>
-                <p className="mt-1 text-sm font-semibold text-[#8a5a10]">{item.role}</p>
-                <p className="mt-4 text-base leading-7 text-neutral-600">{item.detail}</p>
-              </article>
+              </details>
             ))}
           </div>
         </div>
@@ -280,24 +307,32 @@ export default function Home() {
                 const Icon = group.icon;
 
                 return (
-                  <article key={group.title} className="border border-neutral-200 bg-white p-5">
-                    <div className="mb-4 flex items-center gap-3">
-                      <span className="grid size-10 place-items-center rounded-md bg-[#dff3ed] text-[#0f766e]">
-                        <Icon className="size-5" />
-                      </span>
-                      <h3 className="text-lg font-semibold text-neutral-950">{group.title}</h3>
-                    </div>
-                    <div className="flex flex-wrap gap-2">
-                      {group.items.map((item) => (
-                        <span
-                          key={item}
-                          className="rounded-md border border-neutral-200 bg-neutral-50 px-3 py-2 text-sm font-medium text-neutral-700"
-                        >
-                          {item}
+                  <details key={group.title} className="expand-card border border-neutral-200 bg-white p-5">
+                    <summary className="cursor-pointer list-none focus:outline-none">
+                      <div className="mb-4 flex items-center gap-3">
+                        <span className="grid size-10 place-items-center rounded-md bg-[#dff3ed] text-[#0f766e]">
+                          <Icon className="size-5" />
                         </span>
-                      ))}
+                        <h3 className="text-lg font-semibold text-neutral-950">{group.title}</h3>
+                      </div>
+                      <div className="flex flex-wrap gap-2">
+                        {group.items.map((item) => (
+                          <span
+                            key={item}
+                            className="rounded-md border border-neutral-200 bg-neutral-50 px-3 py-2 text-sm font-medium text-neutral-700"
+                          >
+                            {item}
+                          </span>
+                        ))}
+                      </div>
+                      <span className="mt-5 inline-flex text-sm font-semibold text-[#0f766e]">
+                        Click to expand details
+                      </span>
+                    </summary>
+                    <div className="mt-6 border-t border-neutral-200 pt-5">
+                      <p className="text-base leading-8 text-neutral-700">{group.expanded}</p>
                     </div>
-                  </article>
+                  </details>
                 );
               })}
             </div>
@@ -319,7 +354,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="border-b border-neutral-200 bg-[#111827] px-5 py-16 text-white sm:px-8">
+      <section id="projects" className="border-b border-neutral-200 bg-[#111827] px-5 py-16 text-white sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
@@ -328,10 +363,19 @@ export default function Home() {
                 Technical projects coming next.
               </h2>
             </div>
-            <p className="max-w-xl text-base leading-7 text-neutral-300">
-              This section is ready for real case studies: AI, cybersecurity, IoT,
-              systems, networking and modern web work.
-            </p>
+            <div className="max-w-xl">
+              <p className="text-base leading-7 text-neutral-300">
+                This section is ready for real case studies: AI, cybersecurity, IoT,
+                systems, networking and modern web work.
+              </p>
+              <Link
+                className="mt-5 inline-flex h-11 items-center gap-2 rounded-md bg-[#68d391] px-4 text-sm font-semibold text-neutral-950 transition hover:bg-[#8ff0b8]"
+                href="/projects"
+              >
+                Open projects page
+                <ArrowUpRight className="size-4" />
+              </Link>
+            </div>
           </div>
 
           <div className="grid gap-4 lg:grid-cols-3">
@@ -339,11 +383,15 @@ export default function Home() {
               const Icon = project.icon;
 
               return (
-                <article key={project.title} className="border border-neutral-700 bg-[#172033] p-6">
+                <Link
+                  key={project.title}
+                  className="block border border-neutral-700 bg-[#172033] p-6 transition hover:-translate-y-1 hover:border-[#68d391] hover:bg-[#1f2c46]"
+                  href="/projects"
+                >
                   <Icon className="size-7 text-[#68d391]" />
                   <h3 className="mt-5 text-xl font-semibold">{project.title}</h3>
                   <p className="mt-4 text-base leading-7 text-neutral-300">{project.description}</p>
-                </article>
+                </Link>
               );
             })}
           </div>
