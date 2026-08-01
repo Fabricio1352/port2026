@@ -12,110 +12,110 @@ import {
 import { FocusedProfilePage } from "../components/FocusedProfilePage";
 
 export const metadata: Metadata = {
-  title: "AI Automation | Fabricio Aldaco Aguilera",
+  title: "AI Engineering | Fabricio Aldaco Aguilera",
   description:
-    "AI-focused portfolio page for Fabricio Aldaco Aguilera, covering AI agents, automation, Python scripting, APIs, RAG concepts, virtual labs and workflow design.",
+    "AI-focused portfolio page for Fabricio Aldaco Aguilera, covering AI infrastructure, agent creation, machine learning learning paths, hardware-aware deployments and real business implementation.",
 };
 
 export default function AIPage() {
   return (
     <FocusedProfilePage
-      badge="AI Automation | Agents | Software"
-      title="AI-focused software engineer building agents, automations and practical workflows."
-      subtitle="This profile highlights my direction in AI: agents, scripting, APIs, process automation and technical systems that turn repetitive work into reliable workflows."
-      profileName="ai.profile"
+      badge="AI Engineering | Agents | Infrastructure"
+      title="AI engineering focused on infrastructure, agents and real business implementation."
+      subtitle="This profile highlights AI as a practical engineering layer: agent creation, hardware-aware infrastructure, machine learning foundations and implementation patterns that can operate inside real companies."
+      profileName="ai.engineering"
       metrics={[
-        ["AI", "Agents"],
-        ["Python", "Scripting"],
-        ["APIs", "Integration"],
-        ["Labs", "VMs"],
+        ["Agents", "Creation"],
+        ["ML", "Learning"],
+        ["Infra", "Hardware"],
+        ["Business", "Adoption"],
       ]}
       terminalLines={[
-        ["Agents", "task planning + tool use + workflow logic"],
-        ["Automation", "Python scripts + APIs + repeatable processes"],
-        ["Data", "RAG concepts + vector search + structured context"],
-        ["Systems", "VM labs + local tools + infrastructure awareness"],
+        ["Agents", "tool use + memory + workflow orchestration"],
+        ["Infra", "local compute + servers + deployment constraints"],
+        ["ML path", "model concepts + evaluation + applied learning"],
+        ["Company", "process fit + governance + measurable value"],
       ]}
       focusEyebrow="AI Focus"
-      focusTitle="Automation with enough software and systems context to make it useful."
-      focusText="I am not interested in AI as a toy. I care about agents, internal tools, scripts and workflows that reduce manual work and help technical teams move faster."
+      focusTitle="AI that connects models, infrastructure and business workflows."
+      focusText="The goal is not just making prompts. The useful layer is designing agents and AI-enabled workflows that understand context, connect to tools, respect operational limits and solve real business problems."
       tiles={[
         {
-          title: "AI agents",
+          title: "Agent creation",
           icon: Bot,
-          items: ["Tool-using agents", "Task decomposition", "Memory patterns", "Human-in-the-loop flows"],
+          items: ["Tool-using agents", "Memory design", "Human-in-the-loop", "Workflow orchestration"],
         },
         {
-          title: "Automation engineering",
-          icon: Workflow,
-          items: ["Python scripting", "API workflows", "Data cleanup", "Operational reporting"],
-        },
-        {
-          title: "AI application patterns",
-          icon: BrainCircuit,
-          items: ["RAG concepts", "Prompt systems", "Vector databases", "Evaluation basics"],
-        },
-        {
-          title: "Software integration",
-          icon: Code2,
-          items: ["REST APIs", "Webhooks", "Next.js", "Backend services"],
-        },
-        {
-          title: "Lab infrastructure",
+          title: "AI infrastructure",
           icon: Server,
-          items: ["Virtual machines", "Linux environments", "Local tools", "Service diagnostics"],
+          items: ["Local compute", "GPU/CPU awareness", "Server environments", "Deployment constraints"],
         },
         {
-          title: "Network-aware AI",
-          icon: Network,
-          items: ["Secure connectivity", "Internal tools", "Access boundaries", "Automation safety"],
+          title: "Machine learning path",
+          icon: BrainCircuit,
+          items: ["ML courses", "Model concepts", "Evaluation basics", "Applied experiments"],
+        },
+        {
+          title: "Enterprise implementation",
+          icon: Workflow,
+          items: ["Process mapping", "Governance", "Operational adoption", "Value measurement"],
+        },
+        {
+          title: "Knowledge systems",
+          icon: Database,
+          items: ["RAG concepts", "Structured context", "Document workflows", "Searchable knowledge"],
+        },
+        {
+          title: "Integration engineering",
+          icon: Code2,
+          items: ["APIs", "Internal tools", "Data flows", "Secure access"],
         },
       ]}
       proof={[
         {
-          eyebrow: "Strength",
-          title: "Fast technical learning",
-          text: "Comfortable jumping into new tools, reading docs and turning unclear ideas into working workflows.",
-          icon: BrainCircuit,
-        },
-        {
-          eyebrow: "Foundation",
-          title: "Software engineering",
-          text: "Architecture, programming, APIs and analytical problem solving give the AI work a real technical base.",
-          icon: Code2,
-        },
-        {
-          eyebrow: "Systems",
-          title: "Operational context",
-          text: "Experience around servers, support, logs and systems helps build automations that survive real environments.",
+          eyebrow: "Infrastructure",
+          title: "Hardware-aware AI thinking",
+          text: "Understanding that AI systems depend on compute, storage, networking, deployment environments and operational constraints.",
           icon: Server,
         },
         {
-          eyebrow: "Data",
-          title: "Structured context",
-          text: "SQL, documents, logs and technical records are natural inputs for AI-assisted tools and agents.",
-          icon: Database,
+          eyebrow: "Agents",
+          title: "Workflow-oriented design",
+          text: "Focus on agents that plan, use tools, keep context and support human decisions instead of isolated one-off automations.",
+          icon: Bot,
+        },
+        {
+          eyebrow: "Learning",
+          title: "Machine learning foundation",
+          text: "Building the ML base through courses, model concepts, evaluation basics and applied experimentation.",
+          icon: BrainCircuit,
+        },
+        {
+          eyebrow: "Business",
+          title: "Implementation mindset",
+          text: "AI work should map to company processes, reduce friction, improve visibility and create value that can be explained.",
+          icon: Network,
         },
       ]}
       projects={[
         {
-          title: "AI agent control panel",
-          text: "A project lane for supervised agents that handle task planning, file analysis and workflow execution.",
+          title: "AI agent operations platform",
+          text: "A project lane for supervised agents that connect tools, context, memory and workflow execution.",
           icon: Bot,
         },
         {
-          title: "Operational automation scripts",
-          text: "A project lane for Python scripts that reduce manual IT, reporting or data-entry work.",
-          icon: Workflow,
-        },
-        {
-          title: "Knowledge assistant with RAG",
-          text: "A project lane for document search, structured memory and AI answers grounded in real sources.",
+          title: "Enterprise knowledge assistant",
+          text: "A project lane for RAG-style document workflows, technical knowledge bases and source-grounded answers.",
           icon: GitBranch,
         },
+        {
+          title: "AI infrastructure lab",
+          text: "A project lane for testing local compute, server setups, deployment constraints and AI system reliability.",
+          icon: Server,
+        },
       ]}
-      ctaTitle="AI work with software discipline and systems awareness."
-      ctaText="Best fit for roles involving AI automation, internal tools, agent workflows, scripting, APIs and technical process improvement."
+      ctaTitle="AI engineering with infrastructure awareness and business execution."
+      ctaText="Best fit for work involving AI agents, internal platforms, knowledge systems, applied ML learning, infrastructure-aware deployment and real company adoption."
     />
   );
 }

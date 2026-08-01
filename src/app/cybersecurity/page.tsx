@@ -15,108 +15,108 @@ import { FocusedProfilePage } from "../components/FocusedProfilePage";
 export const metadata: Metadata = {
   title: "Cybersecurity | Fabricio Aldaco Aguilera",
   description:
-    "Cybersecurity-focused portfolio page for Fabricio Aldaco Aguilera, covering OWASP, web application security, SecOps, network security, hardening, IAM and lab-driven learning.",
+    "Cybersecurity-focused portfolio page for Fabricio Aldaco Aguilera, covering network security, web security, access control, basic compliance frameworks, hardening and practical defensive operations.",
 };
 
 export default function CybersecurityPage() {
   return (
     <FocusedProfilePage
-      badge="Cybersecurity | SecOps | Web Security"
-      title="Software engineer focused on web security, SecOps fundamentals and defensive thinking."
-      subtitle="This profile highlights cybersecurity through a software engineering lens: OWASP, secure architecture, threat modeling, systems hardening, network security and practical labs."
+      badge="Cybersecurity | Networks | Web Security"
+      title="Cybersecurity profile focused on networks, web applications and practical defensive controls."
+      subtitle="This profile highlights security from a realistic engineering angle: secure networks, web application risk, access control, hardening, documentation and lightweight compliance practices that companies can actually maintain."
       profileName="security.profile"
       metrics={[
-        ["OWASP", "Web apps"],
-        ["SecOps", "Basics"],
         ["Network", "Security"],
-        ["Labs", "VMs"],
+        ["Web", "OWASP"],
+        ["Access", "Control"],
+        ["Compliance", "Basics"],
       ]}
       terminalLines={[
-        ["Web apps", "OWASP + secure architecture + threat modeling"],
-        ["Hardening", "Windows/Linux baselines + secure configuration"],
-        ["Network", "firewall logic + segmentation + Cisco fundamentals"],
-        ["Monitoring", "SIEM basics + logs + incident thinking"],
+        ["Networks", "segmentation + firewall logic + secure access"],
+        ["Web apps", "OWASP + auth risks + secure design"],
+        ["Controls", "MFA + least privilege + documentation"],
+        ["Frameworks", "NIST/CIS-style basics + practical compliance"],
       ]}
       focusEyebrow="Cybersecurity Focus"
-      focusTitle="Security work grounded in software, systems and networks."
-      focusText="The strongest angle is not pretending to be a senior pentester. It is secure engineering, practical SecOps, web app risk thinking and the ability to learn defensive tools fast."
+      focusTitle="Security that improves reliability without overcomplicating the operation."
+      focusText="The focus is practical: reduce risk, document controls, improve access boundaries and understand how security fits into networks, applications, endpoints and daily operations."
       tiles={[
-        {
-          title: "Web application security",
-          icon: Bug,
-          items: ["OWASP Top 10", "Secure design", "Input validation", "Authentication risks"],
-        },
-        {
-          title: "Threat modeling",
-          icon: FileSearch,
-          items: ["Data flows", "Trust boundaries", "Risk prioritization", "Mitigation planning"],
-        },
-        {
-          title: "SecOps fundamentals",
-          icon: Activity,
-          items: ["Incident flow", "Log review", "Alert triage", "Documentation"],
-        },
         {
           title: "Network security",
           icon: Network,
-          items: ["Firewall rules", "Segmentation", "Cisco basics", "Secure remote access"],
+          items: ["Segmentation", "Firewall logic", "Secure remote access", "Traffic awareness"],
         },
         {
-          title: "Identity and access",
+          title: "Web application security",
+          icon: Bug,
+          items: ["OWASP Top 10", "Authentication risks", "Input validation", "Secure design"],
+        },
+        {
+          title: "Access control",
           icon: LockKeyhole,
-          items: ["IAM basics", "Least privilege", "MFA", "Zero Trust concepts"],
+          items: ["Least privilege", "MFA", "Role-based access", "Account hygiene"],
         },
         {
-          title: "Cloud and endpoint security",
+          title: "Security frameworks",
+          icon: FileSearch,
+          items: ["NIST basics", "CIS controls", "Policies", "Evidence gathering"],
+        },
+        {
+          title: "Hardening and endpoints",
           icon: Cloud,
-          items: ["OCI basics", "Hardening", "Compliance checks", "EDR concepts"],
+          items: ["Baseline checks", "Patch awareness", "Secure configs", "Endpoint controls"],
+        },
+        {
+          title: "Detection and response",
+          icon: Activity,
+          items: ["Log review", "Alert triage", "Incident notes", "Escalation context"],
         },
       ]}
       proof={[
         {
-          eyebrow: "Research",
-          title: "OWASP-based thesis",
-          text: "Security research around web applications using OWASP frameworks as the foundation.",
+          eyebrow: "Networks",
+          title: "Security at the connectivity layer",
+          text: "Network fundamentals, firewall logic, segmentation and secure access are treated as core security controls, not side notes.",
+          icon: Network,
+        },
+        {
+          eyebrow: "Web",
+          title: "OWASP-based security thinking",
+          text: "Web security direction based on common application risks, authentication weaknesses, secure architecture and threat documentation.",
           icon: ShieldCheck,
         },
         {
-          eyebrow: "Software",
-          title: "Secure architecture mindset",
-          text: "Software engineering background helps reason about attack surfaces, design flaws and safer implementations.",
-          icon: Code2,
-        },
-        {
           eyebrow: "Operations",
-          title: "Logs and production issues",
-          text: "Support experience with logs, SQL and incidents translates naturally into monitoring and triage.",
+          title: "Practical controls and evidence",
+          text: "Security work needs evidence: configurations, screenshots, logs, policies, checklists and clear handoff notes.",
           icon: Eye,
         },
         {
-          eyebrow: "Networks",
-          title: "Firewall-ready learning path",
-          text: "Network implementation, Cisco fundamentals and firewall-level security are realistic quick-growth areas.",
-          icon: Network,
+          eyebrow: "Software",
+          title: "Engineering judgment",
+          text: "Software background helps reason about attack surfaces, design flaws, data flows and safer implementation decisions.",
+          icon: Code2,
         },
       ]}
       projects={[
         {
+          title: "Network security baseline",
+          text: "A project lane for firewall logic, segmentation notes, secure access checks and network-risk documentation.",
+          icon: Network,
+        },
+        {
           title: "OWASP web security case study",
-          text: "A project lane for documenting vulnerabilities, mitigations and secure architecture decisions.",
+          text: "A project lane for documenting web risks, mitigations, secure architecture choices and testing evidence.",
           icon: Bug,
         },
         {
-          title: "Home or VM security lab",
-          text: "A project lane for hardening, monitoring, firewall rules and incident-style notes in a controlled lab.",
-          icon: ShieldCheck,
-        },
-        {
-          title: "Security automation scripts",
-          text: "A project lane for checks, reports, log parsing and AI-assisted security documentation.",
-          icon: Activity,
+          title: "Lightweight compliance checklist",
+          text: "A project lane for NIST/CIS-style controls, evidence gathering, access reviews and practical security documentation.",
+          icon: FileSearch,
         },
       ]}
-      ctaTitle="Cybersecurity with software judgment and operational discipline."
-      ctaText="Best fit for junior SecOps, web security, security analyst, secure software or technical support roles with a strong security angle."
+      ctaTitle="Cybersecurity with practical controls, network awareness and engineering discipline."
+      ctaText="Best fit for junior security, SecOps, web security, network security support or technical operations roles that need someone who can learn fast and document clearly."
     />
   );
 }

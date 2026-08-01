@@ -3,13 +3,10 @@ import {
   ArrowUpRight,
   BadgeCheck,
   BrainCircuit,
-  Briefcase,
   BriefcaseBusiness,
   Code2,
   Cpu,
   Database,
-  GitBranch,
-  Globe2,
   GraduationCap,
   Mail,
   Network,
@@ -21,125 +18,143 @@ import type { LucideIcon } from "lucide-react";
 
 type IconItem = [LucideIcon, string, string];
 
+const SHOW_PROJECTS_SECTION = false;
+
 const focusAreas = [
   {
-    title: "AI and automation",
+    title: "AI-enabled engineering",
     icon: BrainCircuit,
-    items: ["AI agents", "Python scripting", "Workflow automation", "Virtual lab work"],
+    items: ["Agentic workflows", "Knowledge systems", "Decision support", "Operational platforms"],
     expanded:
-      "Hands-on exploration of agent workflows, prompt systems, local tooling and practical automations that reduce repetitive work. This area can later include deeper case studies, demos and measurable outcomes.",
+      "AI applied as engineering leverage: agentic workflows, structured knowledge, tool-connected systems and decision-support experiences that help teams move faster without losing control or context.",
   },
   {
-    title: "Web cybersecurity",
-    icon: ShieldCheck,
-    items: ["OWASP", "Threat modeling", "Secure architecture", "Web app security"],
-    expanded:
-      "Security direction focused on OWASP thinking, defensive design, application risk, authentication, data flows and clear documentation. This can become the strongest section for security-oriented roles.",
-  },
-  {
-    title: "Systems and networks",
-    icon: Network,
-    items: ["Systems administration", "Network implementation", "Windows/Linux", "Cisco devices"],
-    expanded:
-      "Operational work around endpoints, servers, network fundamentals, troubleshooting and secure connectivity. This section should later include concrete examples from real systems and support work.",
-  },
-  {
-    title: "Modern software",
+    title: "Enterprise software architecture",
     icon: Code2,
-    items: ["Web architectures", "APIs", "Java", "Python", "C"],
+    items: ["Modern web apps", "APIs", "Data flows", "Business logic"],
     expanded:
-      "Software engineering foundation across programming, architecture, APIs and analytical problem solving. The next pass can add real repositories, screenshots and concise technical breakdowns.",
+      "Software creation for business environments: architecture, interfaces, backend/API thinking, data flow design and maintainable solutions that support internal operations and decision making.",
   },
   {
-    title: "IoT development",
-    icon: Cpu,
-    items: ["Microcontrollers", "Embedded logic", "Hardware/software integration", "Prototyping"],
+    title: "Infrastructure and cloud readiness",
+    icon: Server,
+    items: ["Server environments", "Integrations", "Connectivity", "Scalable foundations"],
     expanded:
-      "Builder-oriented experience connecting hardware and software: microcontrollers, embedded logic, serial communication and lab-style prototypes that prove technical curiosity.",
+      "Infrastructure-oriented capability around preparing environments, connecting services, understanding deployment constraints, supporting server setups and designing technical foundations that can grow with the organization.",
   },
   {
-    title: "Project leadership",
+    title: "Operations and troubleshooting",
+    icon: Network,
+    items: ["Network issues", "OS diagnostics", "MDM", "Production support"],
+    expanded:
+      "Troubleshooting across network behavior, operating systems, endpoint management and support workflows. Strong focus on isolating root causes, documenting findings and restoring functionality with business impact in mind.",
+  },
+  {
+    title: "Security-aware engineering",
+    icon: ShieldCheck,
+    items: ["OWASP", "Access control", "Hardening", "Risk documentation"],
+    expanded:
+      "Security as part of delivery: OWASP awareness, access boundaries, hardening mindset, authentication risk, documentation and implementation choices that reduce exposure without blocking execution.",
+  },
+  {
+    title: "Technical project execution",
     icon: BriefcaseBusiness,
-    items: ["Project management", "Prioritization", "Documentation", "Team coordination"],
+    items: ["Ownership", "Prioritization", "Stakeholders", "Documentation"],
     expanded:
-      "Execution layer: organizing work, documenting decisions, coordinating with people and keeping technical projects moving. This should later reference concrete delivery examples.",
+      "Execution skills that matter in technical teams: project ownership, blocker tracking, clear communication, prioritization under pressure, stakeholder updates and documentation that keeps work transferable.",
   },
 ];
 
 const experience = [
   {
-    title: "Systems engineering practice",
-    role: "Software Engineer with hands-on IT operations experience",
+    title: "Engineering practice",
+    role: "Infrastructure operations, endpoint engineering and process automation",
     label: "Current",
     detail:
-      "Administration of systems, endpoints, security compliance, inventories and technology workflows in real operational environments.",
+      "Hands-on work with MDM, endpoint lifecycle, infrastructure workflows, inventory control, compliance checks and automation in real operational environments.",
     expanded:
-      "Current direction: combining software engineering with practical systems work. This includes endpoint workflows, operational troubleshooting, documentation, automation, inventory/control processes and the kind of technical ownership needed when real environments are messy.",
+      "Current direction: solving operational technology problems with engineering discipline. Work includes endpoint provisioning, device compliance, MDM processes, infrastructure coordination, asset visibility, documentation, stakeholder alignment and technical follow-through when priorities change.",
   },
   {
     title: "Production support and troubleshooting",
-    role: "Application, infrastructure and database diagnostics",
+    role: "Application, infrastructure, network and database diagnostics",
     label: "Support",
     detail:
-      "Root-cause analysis using SQL, logs, Unix/Linux environments and structured incident handling for production issues.",
+      "Root-cause analysis across applications, services, operating systems, network behavior, SQL data validation and production incident workflows.",
     expanded:
-      "Experience-oriented lane for investigating issues from symptoms to root cause. Later we can add specifics around logs, SQL queries, escalation, SLA context, incident notes and examples of problems solved.",
+      "Problem-solving lane for moving from symptoms to root cause: reading logs, validating data with SQL, checking services and OS behavior, isolating network or environment factors, documenting findings, escalating with useful context and communicating status clearly under SLA pressure.",
   },
   {
     title: "Software and security foundation",
-    role: "Enterprise architecture, web security and IoT development",
+    role: "Architecture, secure software, IoT and technical learning",
     label: "Engineering",
     detail:
-      "Software engineering background with modern web architecture, OWASP-based security research, microcontrollers and analytical problem solving.",
+      "Engineering foundation with web architecture, OWASP-based security research, microcontrollers, APIs, SQL and analytical problem solving.",
     expanded:
-      "Academic and technical base: architecture, secure web concepts, programming, IoT labs and structured analysis. This card can later become a compact story about the bridge between software, security and systems.",
+      "Technical base: architecture, secure web concepts, programming, IoT labs, APIs, database thinking and structured analysis. The value is not one single tool; it is the ability to learn fast, document clearly and turn technical ambiguity into a path forward.",
   },
 ];
 
 const projectSlots = [
   {
-    title: "AI agent workflows",
+    title: "Engineering projects",
     icon: BrainCircuit,
-    description: "Automation and agent-based workflows for practical technology tasks.",
+    description: "Software, AI and infrastructure work will be added here as real case studies are built or documented.",
   },
   {
-    title: "Web security research",
+    title: "Technical case studies",
     icon: ShieldCheck,
-    description: "OWASP-based work around secure application design and threat modeling.",
+    description: "Each project will focus on the problem, architecture, implementation decisions and measurable value.",
   },
   {
-    title: "IoT and systems labs",
+    title: "Build pipeline",
     icon: Cpu,
-    description: "Microcontroller, virtual machine, network and cybersecurity lab projects.",
+    description: "New repositories and lab work can be created from scratch, refined, and published into this portfolio over time.",
   },
 ];
 
-const metrics = [
-  ["SecOps", "Mindset"],
-  ["AI", "Agents"],
-  ["SysAdmin", "Practice"],
-  ["IoT", "Builder"],
-];
-
-const profileLines = [
-  ["Sys Admin", "systems administration + hardening + automation"],
-  ["Networks", "network implementation + Cisco devices"],
-  ["Systems", "Windows/Linux administration + virtualization"],
-  ["Modern web", "architectures + APIs + secure software"],
+const profileCards = [
+  {
+    eyebrow: "AI / Engineering",
+    title: "Intelligent engineering workflows",
+    text: "Agentic systems, decision support, knowledge infrastructure and AI-enabled operational platforms.",
+  },
+  {
+    eyebrow: "Software",
+    title: "Enterprise software",
+    text: "Modern architectures, APIs, data flows and business-oriented platforms for internal operations.",
+  },
+  {
+    eyebrow: "Cloud / Infrastructure",
+    title: "Technology infrastructure",
+    text: "Cloud-ready solutions, server environments, integrations, connectivity and scalable technical foundations.",
+  },
+  {
+    eyebrow: "Operations",
+    title: "Technical operations",
+    text: "Network and OS-level troubleshooting, MDM, endpoint management, server setup and production support.",
+  },
+  {
+    eyebrow: "Security",
+    title: "Security-minded delivery",
+    text: "OWASP awareness, access control, hardening, documentation and risk-aware implementation decisions.",
+  },
+  {
+    eyebrow: "Delivery",
+    title: "Project execution",
+    text: "Prioritization, stakeholder updates, technical documentation, blocker tracking and ownership through delivery.",
+  },
 ];
 
 const highlights: IconItem[] = [
-  [BrainCircuit, "AI-first mindset", "Learning and building with AI agents, automation and applied workflows."],
-  [Server, "Systems administration", "Comfortable around operating systems, servers, virtualization and support work."],
-  [Database, "SQL and diagnostics", "Able to investigate incidents through logs, data and structured root-cause analysis."],
-  [GraduationCap, "Certifications", "Oracle OCI, project management and conversational English."],
+  [BrainCircuit, "AI-enabled solutions", "Designing agentic workflows, knowledge systems and decision-support tools for operational impact."],
+  [Server, "Infrastructure readiness", "Server environments, endpoint operations, MDM, integrations and reliable technical foundations."],
+  [Database, "Root-cause diagnostics", "Troubleshooting across applications, operating systems, networks, logs and SQL-backed data validation."],
+  [GraduationCap, "Execution and leadership", "Project ownership, prioritization, stakeholder alignment and documentation that keeps delivery moving."],
 ];
 
 const contactLinks: IconItem[] = [
   [Mail, "Email", "mailto:aldacoaguilerafabricio@gmail.com"],
-  [Briefcase, "LinkedIn", "https://www.linkedin.com/"],
-  [GitBranch, "GitHub", "https://github.com/"],
-  [Globe2, "Resume", "#top"],
 ];
 
 export default function Home() {
@@ -161,12 +176,6 @@ export default function Home() {
           <div className="hidden items-center gap-2 md:flex">
             {[
               ["Experience", "#experience"],
-              ["Skills", "#skills"],
-              ["Projects", "/projects"],
-              ["AI", "/ai"],
-              ["Cybersecurity", "/cybersecurity"],
-              ["IT", "/it"],
-              ["Contact", "#contact"],
             ].map(([item, href]) => (
               <Link
                 key={item}
@@ -183,20 +192,20 @@ export default function Home() {
           id="top"
           className="relative mx-auto grid max-w-7xl gap-10 px-5 pb-10 pt-8 sm:px-8 md:pb-16 md:pt-14 lg:grid-cols-[1fr_0.9fr] lg:pb-20 lg:pt-20"
         >
-          <div className="flex flex-col justify-center md:min-h-[500px]">
+          <div className="flex flex-col justify-start md:min-h-[500px] lg:pt-1">
             <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-md border border-[#d6c7a7] bg-white/80 px-3 py-2 text-sm font-semibold text-[#725514] shadow-sm">
               <BadgeCheck className="size-4" />
-              Software Engineer | Systems | AI | Security
+              Engineering mindset | Practical execution
             </p>
 
             <h1 className="max-w-4xl text-4xl font-semibold leading-[1.05] text-neutral-950 sm:text-6xl lg:text-7xl">
-              Software engineer working across IT systems, SecOps, AI automation and practical software.
+              Engineering practical solutions for real technical problems.
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-neutral-700 sm:text-lg">
-              I combine software engineering with real practice in systems administration,
-              web cybersecurity, networks, IoT and AI agents. I like solving technical
-              problems with ownership and clear execution.
+              I focus on understanding the problem, connecting the right tools and delivering
+              complete solutions that are useful in real operations: clear, documented and built
+              to move work forward.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -229,24 +238,21 @@ export default function Home() {
                 </span>
               </div>
 
-              <div className="grid gap-3 sm:grid-cols-2">
-                {metrics.map(([value, label]) => (
-                  <div key={label} className="border border-neutral-800 bg-neutral-900 p-4">
-                    <div className="font-mono text-2xl font-semibold text-white">{value}</div>
-                    <div className="mt-1 text-sm text-neutral-400">{label}</div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="mt-4 grid gap-3">
-                {profileLines.map(([key, value]) => (
-                  <div
-                    key={key}
-                    className="grid grid-cols-[104px_1fr] items-center border border-neutral-800 bg-neutral-900 px-4 py-3 font-mono text-sm"
+              <div className="grid gap-3">
+                {profileCards.map((card) => (
+                  <article
+                    key={card.title}
+                    className="border border-neutral-800 bg-neutral-900/80 p-4 transition hover:border-[#68d391] hover:bg-neutral-900"
                   >
-                    <span className="text-[#68d391]">{key}</span>
-                    <span className="text-neutral-300">{value}</span>
-                  </div>
+                    <div className="mb-2 flex items-center justify-between gap-3">
+                      <span className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[#68d391]">
+                        {card.eyebrow}
+                      </span>
+                      <span className="h-px flex-1 bg-neutral-800" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-white">{card.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-neutral-400">{card.text}</p>
+                  </article>
                 ))}
               </div>
             </div>
@@ -260,12 +266,12 @@ export default function Home() {
             <div>
               <p className="section-label">Experience</p>
               <h2 className="mt-3 max-w-2xl text-3xl font-semibold text-neutral-950 sm:text-4xl">
-                Engineering background with practical systems experience.
+                Engineering background with practical technical execution.
               </h2>
             </div>
             <p className="max-w-xl text-base leading-7 text-neutral-600">
-              Software, systems, support, security and project execution. Direct,
-              technical and delivery-focused.
+              Technical operations, support, networks, automation and project execution.
+              Direct, organized and solution-focused.
             </p>
           </div>
 
@@ -354,49 +360,51 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="projects" className="border-b border-neutral-200 bg-[#111827] px-5 py-16 text-white sm:px-8">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-            <div>
-              <p className="section-label section-label-dark">Projects</p>
-              <h2 className="mt-3 max-w-2xl text-3xl font-semibold sm:text-4xl">
-                Technical projects coming next.
-              </h2>
-            </div>
-            <div className="max-w-xl">
-              <p className="text-base leading-7 text-neutral-300">
-                This section is ready for real case studies: AI, cybersecurity, IoT,
-                systems, networking and modern web work.
-              </p>
-              <Link
-                className="mt-5 inline-flex h-11 items-center gap-2 rounded-md bg-[#68d391] px-4 text-sm font-semibold text-neutral-950 transition hover:bg-[#8ff0b8]"
-                href="/projects"
-              >
-                Open projects page
-                <ArrowUpRight className="size-4" />
-              </Link>
-            </div>
-          </div>
-
-          <div className="grid gap-4 lg:grid-cols-3">
-            {projectSlots.map((project) => {
-              const Icon = project.icon;
-
-              return (
+      {SHOW_PROJECTS_SECTION && (
+        <section id="projects" className="border-b border-neutral-200 bg-[#111827] px-5 py-16 text-white sm:px-8">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+              <div>
+                <p className="section-label section-label-dark">Projects</p>
+                <h2 className="mt-3 max-w-2xl text-3xl font-semibold sm:text-4xl">
+                  Project portfolio in progress.
+                </h2>
+              </div>
+              <div className="max-w-xl">
+                <p className="text-base leading-7 text-neutral-300">
+                  This space will grow with real projects, new repositories and case studies
+                  built around software, infrastructure, security, AI and technical operations.
+                </p>
                 <Link
-                  key={project.title}
-                  className="block border border-neutral-700 bg-[#172033] p-6 transition hover:-translate-y-1 hover:border-[#68d391] hover:bg-[#1f2c46]"
+                  className="mt-5 inline-flex h-11 items-center gap-2 rounded-md bg-[#68d391] px-4 text-sm font-semibold text-neutral-950 transition hover:bg-[#8ff0b8]"
                   href="/projects"
                 >
-                  <Icon className="size-7 text-[#68d391]" />
-                  <h3 className="mt-5 text-xl font-semibold">{project.title}</h3>
-                  <p className="mt-4 text-base leading-7 text-neutral-300">{project.description}</p>
+                  Open projects page
+                  <ArrowUpRight className="size-4" />
                 </Link>
-              );
-            })}
+              </div>
+            </div>
+
+            <div className="grid gap-4 lg:grid-cols-3">
+              {projectSlots.map((project) => {
+                const Icon = project.icon;
+
+                return (
+                  <Link
+                    key={project.title}
+                    className="block border border-neutral-700 bg-[#172033] p-6 transition hover:-translate-y-1 hover:border-[#68d391] hover:bg-[#1f2c46]"
+                    href="/projects"
+                  >
+                    <Icon className="size-7 text-[#68d391]" />
+                    <h3 className="mt-5 text-xl font-semibold">{project.title}</h3>
+                    <p className="mt-4 text-base leading-7 text-neutral-300">{project.description}</p>
+                  </Link>
+                );
+              })}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <section id="contact" className="bg-[#f7f4ef] px-5 py-16 sm:px-8">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-center">

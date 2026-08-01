@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import {
-  ClipboardCheck,
-  Database,
+  Camera,
   FileText,
   HardDrive,
   LifeBuoy,
+  MonitorCog,
   Network,
   Router,
   Server,
@@ -15,110 +15,110 @@ import {
 import { FocusedProfilePage } from "../components/FocusedProfilePage";
 
 export const metadata: Metadata = {
-  title: "IT and Systems | Fabricio Aldaco Aguilera",
+  title: "IT and Technical Operations | Fabricio Aldaco Aguilera",
   description:
-    "IT and systems-focused portfolio page for Fabricio Aldaco Aguilera, covering systems administration, networking, troubleshooting, endpoints, virtualization, SQL/log analysis and project management.",
+    "IT and technical operations portfolio page for Fabricio Aldaco Aguilera, covering Microsoft 365, servers, networking, hardware, software, cameras, endpoints, troubleshooting and project execution.",
 };
 
 export default function ITPage() {
   return (
     <FocusedProfilePage
-      badge="IT Systems | Networks | Technical Operations"
-      title="Software engineer with practical IT, systems and network operations experience."
-      subtitle="This profile highlights the operational side: systems administration, troubleshooting, networking, endpoints, virtualization, documentation and project execution."
-      profileName="it.profile"
+      badge="IT Operations | Microsoft | Infrastructure"
+      title="Technical operations profile across Microsoft, servers, networks, endpoints, hardware and support."
+      subtitle="This profile is the practical IT lane: Microsoft 365, endpoint management, servers, network troubleshooting, hardware/software support, camera systems, documentation and project execution."
+      profileName="it.operations"
       metrics={[
-        ["SysAdmin", "Practice"],
-        ["Network", "Implementation"],
-        ["SQL", "Diagnostics"],
-        ["PM", "Execution"],
+        ["M365", "Admin"],
+        ["Servers", "Ops"],
+        ["Network", "Support"],
+        ["Hardware", "Lifecycle"],
       ]}
       terminalLines={[
-        ["Systems", "Windows/Linux + servers + virtualization"],
-        ["Networks", "Cisco basics + routing + firewall concepts"],
-        ["Support", "logs + SQL + incident ownership"],
-        ["Delivery", "project management + documentation + SLAs"],
+        ["Microsoft", "M365 + users + mail + endpoint workflows"],
+        ["Servers", "Windows/Linux + services + virtualization basics"],
+        ["Networks", "connectivity + routing basics + troubleshooting"],
+        ["Field IT", "hardware + cameras + software + documentation"],
       ]}
       focusEyebrow="IT Focus"
-      focusTitle="Operational technology work with software-level problem solving."
-      focusText="This route is for roles where reliability matters: support engineering, systems work, endpoint administration, network implementation and technical project ownership."
+      focusTitle="Operational technology work for environments where everything has to keep running."
+      focusText="This route is for practical technical work: diagnose problems, configure tools, support users, document processes, coordinate vendors and keep hardware, software and infrastructure aligned with business needs."
       tiles={[
         {
-          title: "Systems administration",
+          title: "Microsoft 365 and endpoints",
+          icon: MonitorCog,
+          items: ["Users/groups", "Outlook/Exchange", "MDM workflows", "Device compliance"],
+        },
+        {
+          title: "Servers and virtualization",
           icon: Server,
-          items: ["Windows/Linux", "Server basics", "Hardening", "Service diagnostics"],
+          items: ["Windows/Linux", "Service checks", "VM basics", "Backups awareness"],
         },
         {
           title: "Networking",
           icon: Network,
-          items: ["Cisco devices", "Routing basics", "Firewall concepts", "Secure connectivity"],
+          items: ["Connectivity", "Routing basics", "Firewall concepts", "Network troubleshooting"],
         },
         {
-          title: "Endpoint operations",
+          title: "Hardware and lifecycle",
           icon: HardDrive,
-          items: ["Device lifecycle", "Compliance checks", "Asset control", "Endpoint troubleshooting"],
+          items: ["Imaging", "Provisioning", "Inventory", "Asset recovery"],
         },
         {
-          title: "Production support",
+          title: "Software support",
           icon: LifeBuoy,
-          items: ["Incident ownership", "SLA awareness", "Stakeholder updates", "Escalation process"],
+          items: ["Installations", "User issues", "Incident ownership", "Escalation"],
         },
         {
-          title: "Diagnostics",
-          icon: Database,
-          items: ["SQL queries", "Log analysis", "Root cause", "Process monitoring"],
-        },
-        {
-          title: "Project management",
-          icon: ClipboardCheck,
-          items: ["Planning", "Prioritization", "Documentation", "Execution follow-through"],
+          title: "Cameras and physical tech",
+          icon: Camera,
+          items: ["Camera systems", "Field checks", "Connectivity", "Vendor coordination"],
         },
       ]}
       proof={[
         {
-          eyebrow: "Support",
-          title: "Production troubleshooting",
-          text: "Experience diagnosing application and infrastructure issues with SQL, logs and Unix/Linux environments.",
+          eyebrow: "Troubleshooting",
+          title: "Systems and network diagnostics",
+          text: "Comfortable moving through connectivity issues, operating system behavior, services, logs, user reports and hardware symptoms.",
           icon: Terminal,
         },
         {
-          eyebrow: "Systems",
-          title: "Endpoint and server context",
-          text: "Comfortable around operating systems, devices, servers, virtualization and practical administration.",
+          eyebrow: "Infrastructure",
+          title: "Server and endpoint context",
+          text: "Practical understanding of devices, servers, virtualization basics, MDM workflows, compliance checks and operational handoff.",
           icon: Wrench,
         },
         {
           eyebrow: "Networks",
-          title: "Network implementation path",
-          text: "Cisco devices, routing basics, firewall-level security and secure access are high-value growth areas.",
+          title: "Connectivity and implementation support",
+          text: "Able to support network implementation, routing basics, secure access, firewall concepts and physical connectivity checks.",
           icon: Router,
         },
         {
           eyebrow: "Process",
-          title: "Documentation and delivery",
-          text: "Strong project management instincts: organize the work, communicate clearly and finish cleanly.",
+          title: "Documentation and project control",
+          text: "Strong fit for IT work that requires checklists, user communication, vendor follow-up, asset tracking and delivery discipline.",
           icon: FileText,
         },
       ]}
       projects={[
         {
-          title: "Systems diagnostics toolkit",
-          text: "A project lane for scripts and notes that check services, logs, network state and common failures.",
+          title: "Endpoint provisioning workflow",
+          text: "A project lane for imaging, Autopilot/MDM notes, verification checklists, compliance status and device handoff.",
+          icon: ShieldCheck,
+        },
+        {
+          title: "IT diagnostics toolkit",
+          text: "A project lane for checking services, logs, network state, disk/memory health, software issues and common operational failures.",
           icon: Terminal,
         },
         {
-          title: "Network implementation notes",
-          text: "A project lane for diagrams, firewall rules, device configs and secure network planning.",
-          icon: Network,
-        },
-        {
-          title: "Endpoint compliance workflow",
-          text: "A project lane for documenting device setup, verification checklists and operational handoff.",
-          icon: ShieldCheck,
+          title: "Infrastructure and camera systems documentation",
+          text: "A project lane for server notes, physical tech, cameras, connectivity diagrams, vendor coordination and maintenance records.",
+          icon: Camera,
         },
       ]}
-      ctaTitle="IT operations with software engineering discipline."
-      ctaText="Best fit for IT engineer, systems engineer, support engineer, network technician or technical operations roles that reward fast learning and ownership."
+      ctaTitle="IT operations with broad technical range and delivery discipline."
+      ctaText="Best fit for IT engineer, systems support, Microsoft 365/endpoint operations, infrastructure technician, network support or technical operations roles that need ownership and range."
     />
   );
 }

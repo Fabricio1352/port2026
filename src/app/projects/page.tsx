@@ -19,36 +19,36 @@ import type { LucideIcon } from "lucide-react";
 export const metadata: Metadata = {
   title: "Projects | Fabricio Aldaco Aguilera",
   description:
-    "Project portfolio for Fabricio Aldaco Aguilera, covering AI automation, cybersecurity, systems, IoT and technical operations work.",
+    "Project portfolio for Fabricio Aldaco Aguilera, prepared for software, infrastructure, security, AI and technical operations case studies.",
 };
 
 const projectTracks = [
   {
-    title: "AI agent workflows",
-    status: "In progress",
+    title: "Engineering projects",
+    status: "Portfolio lane",
     icon: BrainCircuit,
-    summary: "Automation and agent-based workflows for practical technology tasks.",
+    summary: "Software, AI and infrastructure work documented as real case studies.",
     details:
-      "This lane will collect agent experiments, supervised automation flows, documentation assistants and practical scripts that turn repetitive work into reliable processes.",
-    tags: ["AI agents", "Automation", "Python", "Internal tools"],
+      "This lane will receive projects as they are created or refined: architecture notes, implementation details, repository links, screenshots and business context.",
+    tags: ["Software", "AI", "Infrastructure", "Case studies"],
   },
   {
-    title: "Web security research",
-    status: "Research lane",
+    title: "Security and infrastructure work",
+    status: "Portfolio lane",
     icon: ShieldCheck,
-    summary: "OWASP-based work around secure application design and threat modeling.",
+    summary: "Security-aware engineering, infrastructure readiness and operational reliability.",
     details:
-      "This lane will document secure architecture notes, threat modeling exercises, OWASP analysis and web application risk mitigation examples.",
-    tags: ["OWASP", "Threat modeling", "Web security", "Secure design"],
+      "This lane will document work involving access control, hardening, deployment environments, network behavior, troubleshooting and risk-aware technical decisions.",
+    tags: ["Security", "Infrastructure", "Troubleshooting", "Reliability"],
   },
   {
-    title: "IoT and systems labs",
-    status: "Lab lane",
+    title: "Projects built from scratch",
+    status: "Build pipeline",
     icon: Cpu,
-    summary: "Microcontroller, virtual machine, network and cybersecurity lab projects.",
+    summary: "New repositories and labs that can be designed, built and published over time.",
     details:
-      "This lane will group hands-on systems work: VM labs, microcontroller prototypes, network experiments, diagnostics and endpoint/security workflows.",
-    tags: ["IoT", "VMs", "Networks", "Systems"],
+      "This lane is for projects created specifically for the portfolio: internal tools, dashboards, AI-enabled systems, integrations, labs or technical documentation systems.",
+    tags: ["New repos", "Labs", "Dashboards", "Internal tools"],
   },
   {
     title: "Systems diagnostics toolkit",
