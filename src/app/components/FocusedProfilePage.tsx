@@ -1,10 +1,6 @@
-import Link from "next/link";
 import {
-  ArrowLeft,
   ArrowUpRight,
   BadgeCheck,
-  Briefcase,
-  GitBranch,
   Mail,
   Terminal,
 } from "lucide-react";
@@ -27,6 +23,14 @@ type ProjectBlock = {
   title: string;
   text: string;
   icon: LucideIcon;
+  href?: string;
+};
+
+type CertificationBlock = {
+  title: string;
+  status: string;
+  text: string;
+  icon: LucideIcon;
 };
 
 type FocusedProfilePageProps = {
@@ -41,17 +45,11 @@ type FocusedProfilePageProps = {
   focusText: string;
   tiles: Tile[];
   proof: TextBlock[];
+  certifications?: CertificationBlock[];
   projects: ProjectBlock[];
   ctaTitle: string;
   ctaText: string;
 };
-
-const navItems = [
-  ["Home", "/"],
-  ["AI", "/ai"],
-  ["Cybersecurity", "/cybersecurity"],
-  ["IT", "/it"],
-];
 
 export function FocusedProfilePage({
   badge,
@@ -65,6 +63,7 @@ export function FocusedProfilePage({
   focusText,
   tiles,
   proof,
+  certifications,
   projects,
   ctaTitle,
   ctaText,
@@ -75,38 +74,8 @@ export function FocusedProfilePage({
         <div className="absolute inset-0 hero-grid" aria-hidden="true" />
         <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#f7f4ef] to-transparent" />
 
-        <nav className="relative mx-auto flex max-w-7xl items-center justify-between px-5 py-5 sm:px-8">
-          <Link className="flex items-center gap-3" href="/" aria-label="Fabricio Aldaco Aguilera">
-            <span className="grid size-9 place-items-center rounded-md bg-[#111827] text-sm font-semibold text-white">
-              FA
-            </span>
-            <span className="text-sm font-semibold uppercase text-neutral-800">
-              Fabricio Aldaco Aguilera
-            </span>
-          </Link>
-          <div className="hidden items-center gap-2 md:flex">
-            {navItems.map(([label, href]) => (
-              <Link
-                key={href}
-                className="rounded-md px-3 py-2 text-sm font-medium text-neutral-700 transition hover:bg-white hover:text-neutral-950"
-                href={href}
-              >
-                {label}
-              </Link>
-            ))}
-          </div>
-        </nav>
-
         <div className="relative mx-auto grid max-w-7xl gap-10 px-5 pb-10 pt-8 sm:px-8 md:pb-16 md:pt-14 lg:grid-cols-[1fr_0.9fr] lg:pb-20 lg:pt-20">
-          <div className="flex flex-col justify-center md:min-h-[500px]">
-            <Link
-              className="mb-5 inline-flex w-fit items-center gap-2 rounded-md border border-neutral-300 bg-white/80 px-3 py-2 text-sm font-semibold text-neutral-700 shadow-sm transition hover:border-neutral-500"
-              href="/"
-            >
-              <ArrowLeft className="size-4" />
-              Back to main profile
-            </Link>
-
+          <div className="flex flex-col justify-start md:min-h-[500px] lg:pt-6">
             <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-md border border-[#d6c7a7] bg-white/80 px-3 py-2 text-sm font-semibold text-[#725514] shadow-sm">
               <BadgeCheck className="size-4" />
               {badge}
@@ -120,22 +89,6 @@ export function FocusedProfilePage({
               {subtitle}
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                className="inline-flex h-11 items-center gap-2 rounded-md bg-[#111827] px-4 text-sm font-semibold text-white transition hover:bg-[#253044]"
-                href="mailto:aldacoaguilerafabricio@gmail.com"
-              >
-                <Mail className="size-4" />
-                Contact
-              </a>
-              <a
-                className="inline-flex h-11 items-center gap-2 rounded-md border border-neutral-300 bg-white px-4 text-sm font-semibold text-neutral-900 transition hover:border-neutral-500"
-                href="#focus"
-              >
-                <ArrowUpRight className="size-4" />
-                View focus
-              </a>
-            </div>
           </div>
 
           <div className="hidden items-center md:flex lg:justify-end">
@@ -235,30 +188,93 @@ export function FocusedProfilePage({
         </div>
       </section>
 
+      {certifications && certifications.length > 0 && (
+        <section className="border-b border-neutral-200 bg-white px-5 py-16 sm:px-8">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+              <div>
+                <p className="section-label">Certifications and education</p>
+                <h2 className="mt-3 max-w-2xl text-3xl font-semibold text-neutral-950 sm:text-4xl">
+                  Formal learning backed by practical systems work.
+                </h2>
+              </div>
+              <p className="max-w-xl text-base leading-7 text-neutral-600">
+                Cloud, networking and software engineering foundations connected to real IT engineering,
+                infrastructure and operational problem solving.
+              </p>
+            </div>
+
+            <div className="grid gap-4 md:grid-cols-3">
+              {certifications.map((item) => {
+                const Icon = item.icon;
+
+                return (
+                  <article key={item.title} className="border border-neutral-200 bg-[#fbfaf7] p-6">
+                    <div className="mb-5 flex items-center justify-between gap-4">
+                      <span className="grid size-11 place-items-center rounded-md bg-[#dff3ed] text-[#0f766e]">
+                        <Icon className="size-5" />
+                      </span>
+                      <span className="rounded-md bg-white px-3 py-1 text-sm font-semibold text-neutral-700 ring-1 ring-neutral-200">
+                        {item.status}
+                      </span>
+                    </div>
+                    <h3 className="text-xl font-semibold text-neutral-950">{item.title}</h3>
+                    <p className="mt-4 text-base leading-7 text-neutral-600">{item.text}</p>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="border-b border-neutral-200 bg-[#111827] px-5 py-16 text-white sm:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="section-label section-label-dark">Project direction</p>
+              <p className="section-label section-label-dark">Recent project work</p>
               <h2 className="mt-3 max-w-2xl text-3xl font-semibold sm:text-4xl">
-                Built to receive real case studies.
+                Some of the latest systems I have worked on.
               </h2>
             </div>
             <p className="max-w-xl text-base leading-7 text-neutral-300">
-              These are the project lanes to fill first as the portfolio gets real
-              screenshots, repos and writeups.
+              A selected set of recent infrastructure, automation and operations projects,
+              with more work available beyond what is shown here.
             </p>
           </div>
 
-          <div className="grid gap-4 lg:grid-cols-3">
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {projects.map((project) => {
               const Icon = project.icon;
-
-              return (
-                <article key={project.title} className="border border-neutral-700 bg-[#172033] p-6">
+              const content = (
+                <>
                   <Icon className="size-7 text-[#68d391]" />
                   <h3 className="mt-5 text-xl font-semibold">{project.title}</h3>
                   <p className="mt-4 text-base leading-7 text-neutral-300">{project.text}</p>
+                  {project.href && (
+                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#68d391]">
+                      Open case study
+                      <ArrowUpRight className="size-4" />
+                    </span>
+                  )}
+                </>
+              );
+
+              if (project.href) {
+                return (
+                  <a
+                    key={project.title}
+                    className="block border border-neutral-700 bg-[#172033] p-6 transition hover:-translate-y-1 hover:border-[#68d391] hover:bg-[#1f2c46]"
+                    href={project.href}
+                  >
+                    {content}
+                  </a>
+                );
+              }
+
+              return (
+                <article key={project.title} className="border border-neutral-700 bg-[#172033] p-6">
+                  {content}
                 </article>
               );
             })}
@@ -279,8 +295,6 @@ export function FocusedProfilePage({
           <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
             {[
               [Mail, "Email", "mailto:aldacoaguilerafabricio@gmail.com"],
-              [Briefcase, "LinkedIn", "https://www.linkedin.com/"],
-              [GitBranch, "GitHub", "https://github.com/"],
             ].map(([Icon, label, href]) => {
               const LinkIcon = Icon as LucideIcon;
 

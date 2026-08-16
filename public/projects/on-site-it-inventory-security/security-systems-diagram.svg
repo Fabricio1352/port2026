@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">On-site IT inventory security systems diagram</title>
+  <desc id="desc">Network and security systems view for CCTV, access control, rack equipment, Wi-Fi, laptops and audit evidence.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <style>
+      .bg{fill:#fbfaf7}.panel{fill:#fff;stroke:#777;stroke-width:2}.box{fill:#f1f1f1;stroke:#333;stroke-width:2;rx:8}.secure{fill:#e7e7e7;stroke:#111;stroke-width:2;stroke-dasharray:7 5;rx:8}.net{fill:#eaf2ff;stroke:#315d9a;stroke-width:2;rx:8}.sec{fill:#fff4cc;stroke:#8a6500;stroke-width:2;rx:8}.cctv{fill:#edf7ed;stroke:#2f6b38;stroke-width:2;rx:8}.line{fill:none;stroke:#444;stroke-width:2.4;marker-end:url(#arrow)}.dash{fill:none;stroke:#666;stroke-width:2;stroke-dasharray:8 6;marker-end:url(#arrow)}.title{font-family:Arial,Helvetica,sans-serif;font-size:30px;font-weight:700;fill:#111}.label{font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:700;fill:#111}.small{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333}.tiny{font-family:Arial,Helvetica,sans-serif;font-size:12px;fill:#555}.tag{font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:700;fill:#111}
+    </style>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="55" y="65" class="title">IT inventory security controls</text>
+  <text x="55" y="94" class="small">Physical controls + CCTV + controlled access + network equipment placement + audit evidence</text>
+
+  <rect x="45" y="125" width="330" height="500" class="panel"/>
+  <text x="70" y="165" class="label">Inventory room</text>
+  <rect x="75" y="195" width="250" height="105" class="secure"/>
+  <text x="200" y="232" text-anchor="middle" class="label">Security cages</text>
+  <text x="200" y="258" text-anchor="middle" class="small">client + internal assets</text>
+  <text x="200" y="281" text-anchor="middle" class="tiny">assigned / spare / returns</text>
+
+  <rect x="75" y="335" width="250" height="90" class="box"/>
+  <text x="200" y="372" text-anchor="middle" class="label">Staging bench</text>
+  <text x="200" y="398" text-anchor="middle" class="small">laptop intake / prep / handoff</text>
+
+  <rect x="75" y="465" width="115" height="95" class="net"/>
+  <text x="132" y="505" text-anchor="middle" class="label">Rack</text>
+  <text x="132" y="531" text-anchor="middle" class="tiny">switch / firewall</text>
+  <rect x="210" y="465" width="115" height="95" class="sec"/>
+  <text x="267" y="505" text-anchor="middle" class="label">Access</text>
+  <text x="267" y="531" text-anchor="middle" class="tiny">authorized entry</text>
+
+  <rect x="475" y="125" width="330" height="500" class="panel"/>
+  <text x="500" y="165" class="label">Security systems</text>
+  <rect x="515" y="205" width="250" height="80" class="cctv"/>
+  <text x="640" y="238" text-anchor="middle" class="label">CCTV cameras</text>
+  <text x="640" y="263" text-anchor="middle" class="small">entry + inventory + workbench</text>
+  <rect x="515" y="330" width="250" height="80" class="cctv"/>
+  <text x="640" y="363" text-anchor="middle" class="label">NVR / recordings</text>
+  <text x="640" y="388" text-anchor="middle" class="small">event review + evidence</text>
+  <rect x="515" y="455" width="250" height="80" class="sec"/>
+  <text x="640" y="488" text-anchor="middle" class="label">Access log</text>
+  <text x="640" y="513" text-anchor="middle" class="small">who entered + when</text>
+
+  <rect x="905" y="125" width="330" height="500" class="panel"/>
+  <text x="930" y="165" class="label">Office network</text>
+  <rect x="950" y="205" width="240" height="80" class="net"/>
+  <text x="1070" y="238" text-anchor="middle" class="label">Core switch</text>
+  <text x="1070" y="263" text-anchor="middle" class="small">camera + AP + workstation paths</text>
+  <rect x="950" y="330" width="240" height="80" class="net"/>
+  <text x="1070" y="363" text-anchor="middle" class="label">Access points</text>
+  <text x="1070" y="388" text-anchor="middle" class="small">laptop Wi‑Fi coverage</text>
+  <rect x="950" y="455" width="240" height="80" class="box"/>
+  <text x="1070" y="488" text-anchor="middle" class="label">Admin workstation</text>
+  <text x="1070" y="513" text-anchor="middle" class="small">inventory + review tasks</text>
+
+  <path class="line" d="M325 512 H515"/>
+  <text x="420" y="497" text-anchor="middle" class="tiny">rack uplinks</text>
+  <path class="line" d="M640 285 V330"/>
+  <path class="line" d="M765 245 H950"/>
+  <text x="855" y="230" text-anchor="middle" class="tiny">camera network</text>
+  <path class="line" d="M765 370 H950"/>
+  <text x="855" y="356" text-anchor="middle" class="tiny">recording access</text>
+  <path class="dash" d="M267 465 C330 410 430 485 515 495"/>
+  <text x="410" y="455" text-anchor="middle" class="tiny">entry events</text>
+  <path class="line" d="M1070 410 V455"/>
+  <path class="dash" d="M200 425 C380 620 900 620 1070 535"/>
+  <text x="620" y="645" text-anchor="middle" class="tiny">inventory actions reviewed through workstation + evidence trail</text>
+
+  <rect x="55" y="655" width="1170" height="1" fill="#aaa"/>
+  <text x="55" y="685" class="tiny">Simple Visio-style representation: intended for portfolio explanation, not an exact construction drawing.</text>
+</svg>

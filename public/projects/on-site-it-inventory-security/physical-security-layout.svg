@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">On-site IT inventory security floor plan</title>
+  <desc id="desc">Simple office floor plan showing inventory cage, authorized access, CCTV coverage, rack area, staging benches, desks and Wi-Fi coverage.</desc>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0v18" fill="none" stroke="#d7d7d7" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#555"/>
+    </marker>
+    <style>
+      .wall{fill:none;stroke:#5b5b5b;stroke-width:12;stroke-linecap:square}
+      .thin{fill:none;stroke:#787878;stroke-width:3}
+      .desk{fill:#f1f1f1;stroke:#666;stroke-width:2}
+      .zone{fill:#e3e3e3;stroke:#5f5f5f;stroke-width:2}
+      .secure{fill:#d9d9d9;stroke:#333;stroke-width:3;stroke-dasharray:8 5}
+      .rack{fill:#f7f7f7;stroke:#333;stroke-width:2}
+      .cam{fill:#fff;stroke:#111;stroke-width:2}
+      .coverage{fill:#9cc6ff;opacity:.16;stroke:#4a78b8;stroke-width:1.5;stroke-dasharray:6 4}
+      .access{fill:#fff4cc;stroke:#9a6b00;stroke-width:2}
+      .label{font-family:Arial,Helvetica,sans-serif;font-size:17px;fill:#111}
+      .small{font-family:Arial,Helvetica,sans-serif;font-size:13px;fill:#222}
+      .tiny{font-family:Arial,Helvetica,sans-serif;font-size:11px;fill:#444}
+      .line{stroke:#555;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <rect width="1200" height="820" fill="#fafafa"/>
+  <rect x="20" y="20" width="1160" height="780" fill="url(#grid)" stroke="#888" stroke-width="2"/>
+  <path class="wall" d="M20 20H1180V800H20Z"/>
+
+  <!-- inventory / cage area -->
+  <rect x="45" y="70" width="300" height="220" class="secure"/>
+  <text x="195" y="120" text-anchor="middle" class="label">Secure IT inventory cage</text>
+  <text x="195" y="147" text-anchor="middle" class="small">High-value client/internal assets</text>
+  <text x="195" y="170" text-anchor="middle" class="small">Locked storage + assigned/spare separation</text>
+  <rect x="75" y="195" width="70" height="58" class="zone"/>
+  <text x="110" y="229" text-anchor="middle" class="tiny">SPARE</text>
+  <rect x="160" y="195" width="70" height="58" class="zone"/>
+  <text x="195" y="229" text-anchor="middle" class="tiny">ASSIGNED</text>
+  <rect x="245" y="195" width="70" height="58" class="zone"/>
+  <text x="280" y="229" text-anchor="middle" class="tiny">RETURNS</text>
+
+  <!-- door and access -->
+  <rect x="210" y="590" width="105" height="125" class="desk"/>
+  <path class="thin" d="M222 704Q268 655 222 608"/>
+  <path class="thin" d="M303 704Q257 655 303 608"/>
+  <rect x="322" y="620" width="70" height="44" rx="4" class="access"/>
+  <text x="357" y="647" text-anchor="middle" class="tiny">ACCESS</text>
+  <text x="357" y="679" text-anchor="middle" class="tiny">authorized entry</text>
+  <path class="line" d="M392 642H445"/>
+
+  <!-- workbench / rack -->
+  <rect x="50" y="345" width="160" height="240" class="desk"/>
+  <text x="130" y="382" text-anchor="middle" class="label">IT workbench</text>
+  <text x="130" y="407" text-anchor="middle" class="small">laptop staging</text>
+  <rect x="78" y="430" width="52" height="38" class="rack"/>
+  <rect x="78" y="485" width="52" height="38" class="rack"/>
+  <rect x="78" y="540" width="52" height="38" class="rack"/>
+  <rect x="145" y="415" width="42" height="150" class="rack"/>
+  <text x="166" y="493" text-anchor="middle" transform="rotate(-90 166 493)" class="tiny">rack / switch / firewall</text>
+
+  <!-- personal computer area -->
+  <text x="410" y="380" text-anchor="middle" class="small">Admin workstation</text>
+  <text x="410" y="400" text-anchor="middle" class="small">2 monitors</text>
+
+  <!-- desks -->
+  <g id="desks">
+    <rect x="470" y="90" width="240" height="95" class="desk"/><rect x="560" y="111" width="60" height="45" class="rack"/><text x="590" y="174" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="470" y="235" width="240" height="95" class="desk"/><rect x="560" y="256" width="60" height="45" class="rack"/><text x="590" y="319" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="880" y="80" width="240" height="95" class="desk"/><rect x="970" y="101" width="60" height="45" class="rack"/><text x="1000" y="164" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="880" y="225" width="240" height="95" class="desk"/><rect x="970" y="246" width="60" height="45" class="rack"/><text x="1000" y="309" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="470" y="615" width="240" height="95" class="desk"/><rect x="560" y="636" width="60" height="45" class="rack"/><text x="590" y="699" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="735" y="615" width="240" height="95" class="desk"/><rect x="825" y="636" width="60" height="45" class="rack"/><text x="855" y="699" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="470" y="465" width="240" height="95" class="desk"/><rect x="560" y="486" width="60" height="45" class="rack"/><text x="590" y="549" text-anchor="middle" class="tiny">laptop</text>
+    <rect x="735" y="465" width="240" height="95" class="desk"/><rect x="825" y="486" width="60" height="45" class="rack"/><text x="855" y="549" text-anchor="middle" class="tiny">laptop</text>
+  </g>
+
+  <!-- AP and wifi -->
+  <circle cx="710" cy="382" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="710" y="387" text-anchor="middle" class="tiny">AP</text>
+  <circle cx="710" cy="382" r="105" fill="none" stroke="#777" stroke-dasharray="8 8"/>
+  <circle cx="710" cy="382" r="185" fill="none" stroke="#999" stroke-dasharray="8 8"/>
+  <text x="795" y="375" class="tiny">Wi-Fi coverage</text>
+
+  <!-- cameras -->
+  <path class="coverage" d="M50 55 L335 90 L335 260 L50 285 Z"/>
+  <rect x="44" y="45" width="34" height="24" class="cam"/><text x="61" y="41" text-anchor="middle" class="tiny">CAM-01</text>
+  <path class="coverage" d="M1135 55 L800 95 L800 320 L1135 330 Z"/>
+  <rect x="1122" y="45" width="34" height="24" class="cam"/><text x="1139" y="41" text-anchor="middle" class="tiny">CAM-02</text>
+  <path class="coverage" d="M1128 760 L760 610 L1030 420 L1160 570 Z"/>
+  <rect x="1120" y="745" width="34" height="24" class="cam"/><text x="1137" y="738" text-anchor="middle" class="tiny">CAM-03</text>
+  <path class="coverage" d="M60 760 L210 590 L515 760 Z"/>
+  <rect x="45" y="745" width="34" height="24" class="cam"/><text x="62" y="738" text-anchor="middle" class="tiny">CAM-04</text>
+
+  <!-- legend -->
+  <rect x="880" y="660" width="260" height="105" fill="#fff" stroke="#666" stroke-width="1.5"/>
+  <text x="900" y="690" class="label">Controls shown</text>
+  <text x="900" y="716" class="tiny">• CCTV coverage over inventory + entry</text>
+  <text x="900" y="738" class="tiny">• Authorized access point at room entry</text>
+  <text x="900" y="760" class="tiny">• Rack/workbench separated from storage</text>
+</svg>

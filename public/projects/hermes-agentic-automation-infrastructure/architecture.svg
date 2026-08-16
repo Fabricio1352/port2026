@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Hermes agentic automation infrastructure</title>
+  <desc id="desc">Server-hosted agentic automation infrastructure connecting systems, reports, tickets, IT asset management and controlled operations workflows.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+    <style>
+      .bg{fill:#fbfaf7}.box{fill:#fff;stroke:#333;stroke-width:2;rx:10}.core{fill:#111827;stroke:#68d391;stroke-width:3;rx:12}.sys{fill:#eaf2ff;stroke:#315d9a;stroke-width:2;rx:10}.data{fill:#f3f7f6;stroke:#0f766e;stroke-width:2;rx:10}.job{fill:#fff4cc;stroke:#9a6b00;stroke-width:2;rx:10}.sec{fill:#f7e7ea;stroke:#9f1239;stroke-width:2;rx:10}.line{fill:none;stroke:#333;stroke-width:2.5;marker-end:url(#arrow)}.dash{fill:none;stroke:#555;stroke-width:2;stroke-dasharray:8 6;marker-end:url(#arrow)}.title{font-family:Arial,Helvetica,sans-serif;font-size:32px;font-weight:700;fill:#111}.label{font-family:Arial,Helvetica,sans-serif;font-size:19px;font-weight:700;fill:#111}.labelw{font-family:Arial,Helvetica,sans-serif;font-size:22px;font-weight:700;fill:#fff}.small{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#333}.smallw{font-family:Arial,Helvetica,sans-serif;font-size:14px;fill:#d1d5db}.tiny{font-family:Arial,Helvetica,sans-serif;font-size:12px;fill:#555}
+    </style>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="60" y="70" class="title">Hermes agentic automation infrastructure</text>
+  <text x="60" y="100" class="small">Server-hosted automation layer for systems integration, reporting, ticket workflows and IT asset operations.</text>
+
+  <rect x="70" y="165" width="210" height="110" class="box"/>
+  <text x="175" y="205" text-anchor="middle" class="label">Operators</text>
+  <text x="175" y="232" text-anchor="middle" class="small">requests + approvals</text>
+  <text x="175" y="254" text-anchor="middle" class="tiny">Telegram / chat interface</text>
+
+  <rect x="505" y="135" width="270" height="170" class="core"/>
+  <text x="640" y="192" text-anchor="middle" class="labelw">Hermes Agent</text>
+  <text x="640" y="222" text-anchor="middle" class="smallw">agentic orchestration layer</text>
+  <text x="640" y="248" text-anchor="middle" class="smallw">server sandbox + tool runtime</text>
+  <text x="640" y="274" text-anchor="middle" class="smallw">memory, skills, scripts, jobs</text>
+
+  <rect x="70" y="415" width="210" height="110" class="sec"/>
+  <text x="175" y="456" text-anchor="middle" class="label">Security controls</text>
+  <text x="175" y="484" text-anchor="middle" class="small">scoped access</text>
+  <text x="175" y="506" text-anchor="middle" class="tiny">human approval + logs</text>
+
+  <rect x="505" y="425" width="270" height="115" class="data"/>
+  <text x="640" y="469" text-anchor="middle" class="label">Automation modules</text>
+  <text x="640" y="497" text-anchor="middle" class="small">reports • tickets • assets • docs</text>
+  <text x="640" y="519" text-anchor="middle" class="tiny">repeatable workflows and verified outputs</text>
+
+  <rect x="965" y="90" width="230" height="82" class="sys"/>
+  <text x="1080" y="124" text-anchor="middle" class="label">Microsoft 365</text>
+  <text x="1080" y="150" text-anchor="middle" class="small">Graph / Outlook / Excel</text>
+
+  <rect x="965" y="210" width="230" height="82" class="job"/>
+  <text x="1080" y="244" text-anchor="middle" class="label">Ticket workflows</text>
+  <text x="1080" y="270" text-anchor="middle" class="small">creation + updates + context</text>
+
+  <rect x="965" y="330" width="230" height="82" class="data"/>
+  <text x="1080" y="364" text-anchor="middle" class="label">IT asset data</text>
+  <text x="1080" y="390" text-anchor="middle" class="small">inventory + lifecycle + reports</text>
+
+  <rect x="965" y="450" width="230" height="82" class="sys"/>
+  <text x="1080" y="484" text-anchor="middle" class="label">Knowledge base</text>
+  <text x="1080" y="510" text-anchor="middle" class="small">runbooks + project context</text>
+
+  <rect x="965" y="570" width="230" height="82" class="job"/>
+  <text x="1080" y="604" text-anchor="middle" class="label">Scheduled jobs</text>
+  <text x="1080" y="630" text-anchor="middle" class="small">monitoring + recurring reports</text>
+
+  <path class="line" d="M280 220H505"/>
+  <path class="dash" d="M280 470C385 440 430 420 505 462"/>
+  <path class="line" d="M640 305V425"/>
+  <path class="line" d="M775 190C850 145 890 130 965 130"/>
+  <path class="line" d="M775 225C850 240 890 250 965 250"/>
+  <path class="line" d="M775 260C850 330 890 365 965 370"/>
+  <path class="line" d="M775 482H965"/>
+  <path class="line" d="M775 510C855 570 895 610 965 610"/>
+
+  <rect x="350" y="625" width="580" height="55" class="box"/>
+  <text x="640" y="659" text-anchor="middle" class="small">Agentic system: connects tools and systems, automates routine operations, and keeps approval gates for sensitive work.</text>
+</svg>
